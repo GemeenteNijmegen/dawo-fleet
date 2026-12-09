@@ -1,0 +1,610 @@
+{
+  "nodes": {
+    "agenix": {
+      "inputs": {
+        "nixpkgs": [
+          "dawo-core",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795823210,
+        "narHash": "sha256-yPlK2RCDORlzdflKxIudPZ1fspEGTvHxrdUl54R1mOk=",
+        "ref": "refs/heads/main",
+        "rev": "60b6a60f2503f93d131b74c2f7f8600dc6ffbb28",
+        "revCount": 388,
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-agenix"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-agenix"
+      }
+    },
+    "apple-silicon": {
+      "inputs": {
+        "flake-compat": "flake-compat",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796611827,
+        "narHash": "sha256-ySWPcZcaWwSUdafcwrCO8x1rxhLdbRDPoeABilmq4f0=",
+        "ref": "refs/heads/main",
+        "rev": "63771ad9cbd476931681191c1b93cd9a8a497dc0",
+        "revCount": 944,
+        "type": "git",
+        "url": "https://github.com/nix-community/nixos-apple-silicon"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://github.com/nix-community/nixos-apple-silicon"
+      }
+    },
+    "comin": {
+      "inputs": {
+        "flake-compat": "flake-compat_2",
+        "nixpkgs": [
+          "dawo-core",
+          "nixpkgs"
+        ],
+        "treefmt-nix": "treefmt-nix"
+      },
+      "locked": {
+        "lastModified": 1796635704,
+        "narHash": "sha256-cbRRXdwLBYkGL74keUyH8rI2I1B1KojfXG3PHWXWqok=",
+        "ref": "refs/heads/main",
+        "rev": "547a10f3a3ff24c776425bc518f06c778de06d89",
+        "revCount": 557,
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-comin"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-comin"
+      }
+    },
+    "crane": {
+      "locked": {
+        "lastModified": 1793836618,
+        "narHash": "sha256-TREenflwEjxOSq292FYwbc3kEm7TDRtXCZRNWEdjBmg=",
+        "owner": "ipetkov",
+        "repo": "crane",
+        "rev": "79fd63528501446749c09f08cad486a58c7d173e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ipetkov",
+        "repo": "crane",
+        "type": "github"
+      }
+    },
+    "dawo-core": {
+      "inputs": {
+        "agenix": "agenix",
+        "comin": "comin",
+        "deploy-rs": "deploy-rs",
+        "disko": "disko",
+        "flake-parts": "flake-parts",
+        "home-manager": "home-manager",
+        "import-tree": "import-tree",
+        "kconfig-declarative": "kconfig-declarative",
+        "lanzaboote": "lanzaboote",
+        "make-shell": "make-shell",
+        "nix-flatpak": "nix-flatpak",
+        "nix-maid": "nix-maid",
+        "nix-offline-iso": "nix-offline-iso",
+        "nixos-hardware": "nixos-hardware",
+        "nixpkgs": "nixpkgs",
+        "nixpkgs-unstable": "nixpkgs-unstable",
+        "rust-overlay": "rust-overlay",
+        "sextant": "sextant",
+        "treefmt-nix": "treefmt-nix_2"
+      },
+      "locked": {
+        "lastModified": 1796702123,
+        "narHash": "sha256-LK5ehjvLEjbFx3Med24RQzAXXcyDy4fwRLcPlTl2z3g=",
+        "ref": "refs/heads/main",
+        "rev": "c9e2f246bf6b230cc840b0712727b54a85de5d97",
+        "revCount": 239,
+        "type": "git",
+        "url": "https://codeberg.org/DAWO/DAWO-Core"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://codeberg.org/DAWO/DAWO-Core"
+      }
+    },
+    "deploy-rs": {
+      "inputs": {
+        "flake-compat": "flake-compat_3",
+        "nixpkgs": [
+          "dawo-core",
+          "nixpkgs"
+        ],
+        "utils": "utils"
+      },
+      "locked": {
+        "lastModified": 1796424812,
+        "narHash": "sha256-ea7wYJkqFgqdr4+mw1XCdykljxRPCiLioTpwLPr5jXg=",
+        "ref": "refs/heads/master",
+        "rev": "34e1c5895f8bfd00e2dfb12548c0041407dce717",
+        "revCount": 425,
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-deploy-rs"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-deploy-rs"
+      }
+    },
+    "disko": {
+      "inputs": {
+        "nixpkgs": [
+          "dawo-core",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796026689,
+        "narHash": "sha256-D95UsazXHYGv3cCKoiKAdkWttY+IewbtrCy1IB/b7rQ=",
+        "ref": "refs/heads/master",
+        "rev": "b4b178f363e2e301a6137d734414b1c0182690aa",
+        "revCount": 1423,
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-disko"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-disko"
+      }
+    },
+    "flake-compat": {
+      "locked": {
+        "lastModified": 1761640442,
+        "narHash": "sha256-AtrEP6Jmdvrqiv4x2xa5mrtaIp3OEe8uBYCDZDS+hu8=",
+        "owner": "nix-community",
+        "repo": "flake-compat",
+        "rev": "4a56054d8ffc173222d09dad23adf4ba946c8884",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "flake-compat",
+        "type": "github"
+      }
+    },
+    "flake-compat_2": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1765121682,
+        "narHash": "sha256-4VBOP18BFeiPkyhy9o4ssBNQEvfvv1kXkasAYd0+rrA=",
+        "owner": "NixOS",
+        "repo": "flake-compat",
+        "rev": "65f23138d8d09a92e30f1e5c87611b23ef451bf3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "flake-compat",
+        "type": "github"
+      }
+    },
+    "flake-compat_3": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1733328505,
+        "narHash": "sha256-NeCCThCEP3eCl2l/+27kNNK7QrwZB1IJCrXfrbv5oqU=",
+        "owner": "edolstra",
+        "repo": "flake-compat",
+        "rev": "ff81ac966bb2cae68946d5ed5fc4994f96d0ffec",
+        "type": "github"
+      },
+      "original": {
+        "owner": "edolstra",
+        "repo": "flake-compat",
+        "type": "github"
+      }
+    },
+    "flake-compat_4": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1767039857,
+        "narHash": "sha256-vNpUSpF5Nuw8xvDLj2KCwwksIbjua2LZCqhV1LNRDns=",
+        "owner": "NixOS",
+        "repo": "flake-compat",
+        "rev": "5edf11c44bc78a0d334f6334cdaf7d60d732daab",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "flake-compat",
+        "type": "github"
+      }
+    },
+    "flake-compat_5": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1696426674,
+        "narHash": "sha256-kvjfFW7WAETZlt09AgDn1MrtKzP7t90Vf7vypd3OL1U=",
+        "owner": "edolstra",
+        "repo": "flake-compat",
+        "rev": "0f9255e01c2351cc7d116c072cb317785dd33b33",
+        "type": "github"
+      },
+      "original": {
+        "owner": "edolstra",
+        "repo": "flake-compat",
+        "type": "github"
+      }
+    },
+    "flake-parts": {
+      "inputs": {
+        "nixpkgs-lib": [
+          "dawo-core",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796169493,
+        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
+        "ref": "refs/heads/main",
+        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
+        "revCount": 503,
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-flake-parts"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-flake-parts"
+      }
+    },
+    "home-manager": {
+      "inputs": {
+        "nixpkgs": [
+          "dawo-core",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796619730,
+        "narHash": "sha256-oTnQZxyHhr3Gi29Qv6jkeM8pAI1H3qezzf3M7te2+pQ=",
+        "ref": "refs/heads/master",
+        "rev": "b477e688fdb29844e805cc87dd2417875fbdb853",
+        "revCount": 7685,
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-home-manager"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-home-manager"
+      }
+    },
+    "import-tree": {
+      "locked": {
+        "lastModified": 1788467110,
+        "narHash": "sha256-ljEMTXP/rH0tOvDzc9gzwww6KcHRPRnEHzd9lK48V7s=",
+        "ref": "refs/heads/main",
+        "rev": "eb1b52eaecc57f7c136d07ae8a93e724dfecac46",
+        "revCount": 104,
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-import-tree"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-import-tree"
+      }
+    },
+    "kconfig-declarative": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1767464959,
+        "narHash": "sha256-mLrvQ7oNcueBVmNcot+aKwOYLDhvQQt8idUvr1fZOP4=",
+        "ref": "refs/heads/main",
+        "rev": "d936b450b065cbc15c3db5efc37cec527bce655e",
+        "revCount": 3,
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-kconfig-declarative"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-kconfig-declarative"
+      }
+    },
+    "lanzaboote": {
+      "inputs": {
+        "crane": "crane",
+        "nixpkgs": [
+          "dawo-core",
+          "nixpkgs"
+        ],
+        "pre-commit": "pre-commit",
+        "rust-overlay": [
+          "dawo-core",
+          "rust-overlay"
+        ]
+      },
+      "locked": {
+        "lastModified": 1794657966,
+        "narHash": "sha256-Yb47Gb1KlSGsedQuAqdDz/NNr9goz9PI+uCBDybN9Cs=",
+        "ref": "refs/heads/master",
+        "rev": "69c7f74b872aae4f360bdd0050106e0fddfed7aa",
+        "revCount": 1141,
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-lanzaboote"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-lanzaboote"
+      }
+    },
+    "make-shell": {
+      "inputs": {
+        "flake-compat": "flake-compat_5"
+      },
+      "locked": {
+        "lastModified": 1733933815,
+        "narHash": "sha256-9JjM7eT66W4NJAXpGUsdyAFXhBxFWR2Z9LZwUa7Hli0=",
+        "ref": "refs/heads/main",
+        "rev": "ffeceae9956df03571ea8e96ef77c2924f13a63c",
+        "revCount": 23,
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-make-shell"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-make-shell"
+      }
+    },
+    "nix-flatpak": {
+      "locked": {
+        "lastModified": 1791644268,
+        "narHash": "sha256-f7Z4PmfnRxf7+37NN48ep+KsQauGtL5REE99pJtMNp8=",
+        "ref": "refs/heads/main",
+        "rev": "02656785ab214fa1c9655f1beaaf0269eeeec2ca",
+        "revCount": 124,
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-nix-flatpak"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-nix-flatpak"
+      }
+    },
+    "nix-maid": {
+      "locked": {
+        "lastModified": 1795368880,
+        "narHash": "sha256-KwipEAmXRwCpFccoUXkE7bw4Rg3Fqlm0GpSVNLlvCTU=",
+        "ref": "refs/heads/master",
+        "rev": "d104b7497d15a593c3b5d6200d392320d626892a",
+        "revCount": 139,
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-nix-maid"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-nix-maid"
+      }
+    },
+    "nix-offline-iso": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791227969,
+        "narHash": "sha256-vBfoZkUt1kLu6tFd5bpFgqCGnO43UWbr/StbEIAIB/8=",
+        "ref": "refs/heads/main",
+        "rev": "9744c5e3b9eaef3d9d67930f23d527e74e6fff88",
+        "revCount": 117,
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-nix-offline-iso"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-nix-offline-iso"
+      }
+    },
+    "nixos-hardware": {
+      "inputs": {
+        "nixpkgs": [
+          "dawo-core",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796585350,
+        "narHash": "sha256-Dk0+iKrFuEIWe8OwbFun2M5pZ5+ddsqcqAa0bO6/alk=",
+        "ref": "refs/heads/master",
+        "rev": "14eac95b1e36fede3d2c7e4f4c659b2ceb5307c1",
+        "revCount": 2961,
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-nixos-hardware"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-nixos-hardware"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1796288735,
+        "narHash": "sha256-kTFKIqEYYC5XSV9vsMic8DpG/0cu+c0KPrglSt/AA0E=",
+        "rev": "dd3cfcafd3168dacca0c76edcb40f60247041ade",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.937.dd3cfcafd316/nixexprs.tar.zst"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst"
+      }
+    },
+    "nixpkgs-unstable": {
+      "locked": {
+        "lastModified": 1796307004,
+        "narHash": "sha256-wy405DRaPEGhNwaBtRLZQCSsyqvfelMXIAlUyd0pJ8w=",
+        "rev": "9166c1c574e359658c018c4a8a852ded7e553a18",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1135301.9166c1c574e3/nixexprs.tar.zst"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst"
+      }
+    },
+    "pre-commit": {
+      "inputs": {
+        "flake-compat": "flake-compat_4",
+        "nixpkgs": [
+          "dawo-core",
+          "lanzaboote",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1793686154,
+        "narHash": "sha256-Zb/0L3soxrkfcrywpfp0J++0WFLB3tzh0Xtx9up+VNc=",
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "rev": "204b6977e00caac19e2313015a598543ca7be150",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "apple-silicon": "apple-silicon",
+        "dawo-core": "dawo-core",
+        "nixpkgs": [
+          "dawo-core",
+          "nixpkgs"
+        ]
+      }
+    },
+    "rust-overlay": {
+      "inputs": {
+        "nixpkgs": [
+          "dawo-core",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796642130,
+        "narHash": "sha256-xqmqQpn59SI0rEhMilFce3E66eqO1F4sJ2bLVlA5X0I=",
+        "ref": "refs/heads/master",
+        "rev": "d1fd66043cfadc7c1ab50a42772ca4db7a4aa2c0",
+        "revCount": 2389,
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-rust-overlay"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-rust-overlay"
+      }
+    },
+    "sextant": {
+      "inputs": {
+        "disko": [
+          "dawo-core",
+          "disko"
+        ],
+        "nixpkgs": [
+          "dawo-core",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796638931,
+        "narHash": "sha256-JBtcqAvv43dunQ+h7Uk0SfjBlZEaqH2m5nym6/xPWQQ=",
+        "ref": "refs/heads/main",
+        "rev": "95395455712d56279d4a80ce85663070cba53bc5",
+        "revCount": 1105,
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-DAWO-Sextant"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-DAWO-Sextant"
+      }
+    },
+    "systems": {
+      "locked": {
+        "lastModified": 1681028828,
+        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-systems",
+        "repo": "default",
+        "type": "github"
+      }
+    },
+    "treefmt-nix": {
+      "inputs": {
+        "nixpkgs": [
+          "dawo-core",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1770228511,
+        "narHash": "sha256-wQ6NJSuFqAEmIg2VMnLdCnUc0b7vslUohqqGGD+Fyxk=",
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "rev": "337a4fe074be1042a35086f15481d763b8ddc0e7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
+    "treefmt-nix_2": {
+      "inputs": {
+        "nixpkgs": [
+          "dawo-core",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796276933,
+        "narHash": "sha256-E2C564piKu5af5zZVZh2xQjz/eH45Dj8o8xRGfzT5L0=",
+        "ref": "refs/heads/main",
+        "rev": "6a8b297e5511e51b6da5b6c72de8ff85aba1dcaf",
+        "revCount": 699,
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-treefmt-nix"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://code.overheid.nl/DAWO/mirror-treefmt-nix"
+      }
+    },
+    "utils": {
+      "inputs": {
+        "systems": "systems"
+      },
+      "locked": {
+        "lastModified": 1731533236,
+        "narHash": "sha256-l0KFg5HjrsfsO/JpG+r7fRrqm12kzFHyUHqHCVpMMbI=",
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "rev": "11707dc2f618dd54ca8739b309ec4fc024de578b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
