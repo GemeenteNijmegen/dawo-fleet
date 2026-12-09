@@ -64,10 +64,10 @@ hardware.
 
 ## Step 2: install on the MacBook
 
-Follows the nixos-apple-silicon
+See [INSTALL-MACBOOK.md](INSTALL-MACBOOK.md). Follows the nixos-apple-silicon
 [UEFI standalone guide](https://github.com/nix-community/nixos-apple-silicon/blob/main/docs/uefi-standalone.md),
-using this flake instead of a hand-written configuration. Written up in
-detail as the next step. In short: back up the Mac, run the Asahi installer
+using this flake instead of a hand-written configuration. Summary:
+back up the Mac, run the Asahi installer
 from macOS to shrink macOS and add a UEFI-only stub (macOS stays fully
 usable), boot the nixos-apple-silicon installer from a USB stick, create the
 root partition, run `nixos-generate-config --root /mnt`, copy its
