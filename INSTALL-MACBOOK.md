@@ -56,10 +56,26 @@ pick `USB 0`. At the prompt run `sudo su`. Connect to Wi-Fi with `iwctl`
 
 ```sh
 sgdisk /dev/nvme0n1 -n 0:0 -s      # new partition in the free space
-sgdisk /dev/nvme0n1 -p             # note its number: type 8300, second to last
+sgdisk /dev/nvme0n1 -p             # list the partitions
 ```
 
-Then format it. Replace `5` with the number you noted.
+The list looks like this:
+
+```
+Number  Start   End      Size       Code  Name
+   1    ...              500.0 MiB  FFFF  iBootSystemContainer
+   2    ...              150.0 GiB  AF0A  Container            <- macOS
+   3    ...              2.3 GiB    AF0A                       <- Asahi stub
+   4    ...              489.0 MiB  EF00                       <- DAWO boot partition
+   5    ...              80.0 GiB   8300                       <- NEW: this one
+   6    ...              5.0 GiB    FFFF  RecoveryOSContainer
+```
+
+Find the row with **Code 8300** whose size matches the space you freed. Its
+number (usually second to last, here `5`) makes the partition's name:
+`/dev/nvme0n1p5`. The commands below use `5`; if your number differs, change
+`nvme0n1p5` to match. Not sure? Stop and ask before formatting: formatting the
+wrong partition erases macOS.
 
 **Option A, encrypted (recommended, close to DAWO's default):**
 
