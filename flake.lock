@@ -99,7 +99,9 @@
         "nixpkgs": "nixpkgs",
         "nixpkgs-unstable": "nixpkgs-unstable",
         "rust-overlay": "rust-overlay",
-        "sextant": "sextant",
+        "sextant": [
+          "sextant"
+        ],
         "treefmt-nix": "treefmt-nix_2"
       },
       "locked": {
@@ -158,6 +160,28 @@
       "original": {
         "type": "git",
         "url": "https://code.overheid.nl/DAWO/mirror-disko"
+      }
+    },
+    "disko_2": {
+      "inputs": {
+        "nixpkgs": [
+          "sextant",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1768920986,
+        "narHash": "sha256-CNzzBsRhq7gg4BMBuTDObiWDH/rFYHEuDRVOwCcwXw4=",
+        "owner": "nix-community",
+        "repo": "disko",
+        "rev": "de5708739256238fb912c62f03988815db89ec9a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "ref": "latest",
+        "repo": "disko",
+        "type": "github"
       }
     },
     "flake-compat": {
@@ -450,6 +474,22 @@
         "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst"
       }
     },
+    "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1794042290,
+        "narHash": "sha256-ziZn2PvCJE5JEEpqTdxXwJpPB+L3YqoCpTAMCzyaP3U=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "f4a03c008967841f2a0b3cb7c436fc6fc31671f6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "pre-commit": {
       "inputs": {
         "flake-compat": "flake-compat_4",
@@ -480,7 +520,8 @@
         "nixpkgs": [
           "dawo-core",
           "nixpkgs"
-        ]
+        ],
+        "sextant": "sextant"
       }
     },
     "rust-overlay": {
@@ -506,27 +547,22 @@
     },
     "sextant": {
       "inputs": {
-        "disko": [
-          "dawo-core",
-          "disko"
-        ],
-        "nixpkgs": [
-          "dawo-core",
-          "nixpkgs"
-        ]
+        "disko": "disko_2",
+        "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1796638931,
-        "narHash": "sha256-JBtcqAvv43dunQ+h7Uk0SfjBlZEaqH2m5nym6/xPWQQ=",
-        "ref": "refs/heads/main",
-        "rev": "95395455712d56279d4a80ce85663070cba53bc5",
-        "revCount": 1105,
+        "lastModified": 1796997675,
+        "narHash": "sha256-pZBOTM9iey9B1/KijQAdy4pP5E2w8ObFynqOKLOFf4s=",
+        "ref": "refs/tags/v1.0.1",
+        "rev": "da6d873825c8bbf0e93aba25a39403fa31ee765c",
+        "revCount": 1285,
         "type": "git",
-        "url": "https://code.overheid.nl/DAWO/mirror-DAWO-Sextant"
+        "url": "https://codeberg.org/DAWO/DAWO-Sextant"
       },
       "original": {
+        "ref": "refs/tags/v1.0.1",
         "type": "git",
-        "url": "https://code.overheid.nl/DAWO/mirror-DAWO-Sextant"
+        "url": "https://codeberg.org/DAWO/DAWO-Sextant"
       }
     },
     "systems": {

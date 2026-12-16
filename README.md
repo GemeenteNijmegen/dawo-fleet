@@ -74,6 +74,11 @@ root partition, run `nixos-generate-config --root /mnt`, copy its
 `hardware-configuration.nix` over `hosts/dawo-macbook-m1/hardware-configuration.nix`,
 and `nixos-install --flake .#dawo-macbook-m1`.
 
+## Step 3: fleet management on AWS
+
+See [infra/README.md](infra/README.md): an AWS CDK stack that runs the Sextant
+console on a NixOS Graviton instance, with Cognito sign-in.
+
 ## Updates
 
 Devices follow this repository through DAWO's auto-update (comin), set in
