@@ -45,10 +45,58 @@ You should then see U-Boot with the Asahi logo. Hold the power button to shut do
 
 ## 3. Boot the installer
 
-Plug in the stick and start the Mac. U-Boot boots from USB. If it boots
-something else, press a key at the U-Boot countdown, run `bootmenu -e` and
-pick `USB 0`. At the prompt run `sudo su`. Connect to Wi-Fi with `iwctl`
-(`station wlan0 connect <name>`).
+Here the Mac starts from the USB stick instead of macOS. Nothing on the disk
+changes yet.
+
+1. **Shut the Mac down completely** (Apple menu → Shut Down).
+2. **Plug in the USB stick** (with a USB-C adapter if needed). Use a port
+   directly on the Mac, not a hub.
+3. **Start the Mac in the startup picker:** press and *hold* the power button
+   until you see *Loading startup options*, then let go. You see macOS and
+   `DAWO` (the name you gave in step 2).
+4. **Choose `DAWO` and click Continue.** This starts the small Asahi stub,
+   not DAWO itself yet. You see the Asahi logo and then text from *U-Boot*,
+   a small program that boots Linux.
+5. **U-Boot finds the stick by itself** and starts it. After a few seconds a
+   *GRUB* menu appears; leave it alone or press Enter on the first entry.
+   - If U-Boot does not start from the stick (you see an error, or it stops
+     at a `=>` prompt): press any key when it counts down, type
+     `bootmenu -e` and press Enter, press an arrow key straight away, select
+     `USB 0` and press Enter. No `USB 0`? Press Escape, unplug and replug
+     the stick, type `usb reset`, then `bootmenu -e` again.
+6. **Wait for the installer to load** (about a minute). You end at a black
+   screen with text and a prompt like `[nixos@nixos:~]$`. There is no mouse
+   or desktop: you type everything.
+   - Text too small? Type `setfont ter-v32n` and press Enter.
+7. **Become administrator:** type `sudo su` and press Enter. The prompt
+   changes to `[root@nixos:~]#`.
+8. **Connect to Wi-Fi:**
+
+   ```sh
+   iwctl
+   ```
+
+   This opens a Wi-Fi prompt (`[iwd]#`). In it, type:
+
+   ```
+   station wlan0 scan
+   station wlan0 get-networks
+   station wlan0 connect "Name of your Wi-Fi"
+   ```
+
+   Type your Wi-Fi password when asked, then `exit`. Check that the
+   internet works:
+
+   ```sh
+   ping -c 3 nixos.org
+   ```
+
+   Three replies means you are online. If `wlan0` is unknown, type
+   `device list` inside `iwctl` to see the right name.
+
+The keyboard is set to US layout here: on a Dutch or other layout some symbols
+are in other places (for example `-` and `/`). macOS is untouched; to go back,
+shut down, hold the power button and pick macOS.
 
 ## 4. Create the DAWO partition
 
