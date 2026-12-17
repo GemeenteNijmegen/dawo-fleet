@@ -4,7 +4,7 @@
   "oidcIssuer": "https://cognito-idp.eu-central-1.amazonaws.com/eu-central-1_EXAMPLE",
   "oidcClientId": "exampleclientid",
   "ownerGroup": "sextant-owners",
-  "fleetRepoUrl": "https://github.com/OWNER/dawo-fleet.git",
+  "fleetRepoUrl": "https://github.com/GemeenteNijmegen/dawo-fleet.git",
   "secrets": {
     "oidcClientSecret": "dawo/sextant/oidc-client-secret",
     "githubToken": "dawo/sextant/github-token",

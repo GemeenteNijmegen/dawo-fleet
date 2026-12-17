@@ -15,7 +15,7 @@
 
   # Devices follow this repository, which pins the core. Change this to the
   # GitHub repository once it exists (an SSH URL plus a deploy key if private).
-  dawo.autoUpdate.options.repoUrl = lib.mkDefault "https://github.com/OWNER/dawo-fleet.git";
+  dawo.autoUpdate.options.repoUrl = lib.mkDefault "https://github.com/GemeenteNijmegen/dawo-fleet.git";
 
   # No TPM on a Mac and no lanzaboote path for Asahi: Secure Boot stays off.
   dawo.secureboot.enable = false;

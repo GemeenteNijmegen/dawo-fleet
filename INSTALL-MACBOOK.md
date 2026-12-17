@@ -152,7 +152,7 @@ mkdir -p /mnt/boot
 mount /dev/disk/by-partuuid/$(cat /proc/device-tree/chosen/asahi,efi-system-partition) /mnt/boot
 
 nix-shell -p git
-git clone https://github.com/OWNER/dawo-fleet /mnt/etc/dawo-fleet
+git clone https://github.com/GemeenteNijmegen/dawo-fleet /mnt/etc/dawo-fleet
 cd /mnt/etc/dawo-fleet
 
 # Record the real partitions (EFI UUID, and LUKS if you chose option A).

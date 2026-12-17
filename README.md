@@ -52,7 +52,7 @@ Nothing on the Mac's disk changes in this step.
    ```sh
    export NIX_CONFIG="experimental-features = nix-command flakes"
    nixos-install --no-root-passwd \
-     --flake git+https://github.com/OWNER/dawo-fleet#dawo-macbook-m1-vm
+     --flake git+https://github.com/GemeenteNijmegen/dawo-fleet#dawo-macbook-m1-vm
    reboot
    ```
 
