@@ -20,6 +20,8 @@ the NixOS binary cache (about 5 GB download). The Asahi kernel and U-Boot are
 not cached and are compiled on the Mac during install, which takes roughly
 30 to 60 minutes on an M1.
 
+First put this repository on GitHub: see [PUBLISH-TO-GITHUB.md](PUBLISH-TO-GITHUB.md).
+
 ## Step 1: try it in a UTM virtual machine
 
 Nothing on the Mac's disk changes in this step.
